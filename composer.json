@@ -1,0 +1,11 @@
+{
+    "name": "victorarevalo29/propuesta-poo-sistemareservaespacios",
+    "description": "Sistema de Reserva de Espacios - Propuesta POO",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {}
+}
